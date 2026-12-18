@@ -643,7 +643,11 @@ cursor: pointer;
 
 
 /* Media Query For Mobile */
-@media only screen and ( max-width: 900px ) {
+@media (min-width: 320px) and (max-width: 900px) {
+
+body {
+    overflow-x: hidden;
+}
 
 header {
     padding-top: 70px;
@@ -1000,23 +1004,42 @@ margin-top: 40px;
 }
 
 .topfooter {
-    display: flex; max-width: 100%;
-    background-color: #CCFF8B; gap: 20px;
-  align-items: center; border-radius: 10px;
-
-} 
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  max-width: 90%;
+  min-width: 0;
+  margin: 0 20px;
+  padding: 20px;
+  background-color: #ccff8b;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
 
 .foot-head {
-    font-family: Lexend Exa, sans-serif;
-    font-weight: 600; font-size: 30px;
-    line-height: 40px; letter-spacing: -4px; 
+  font-family: "Lexend Exa", sans-serif;
+  font-weight: 600;
+  font-size: 23px;
+  line-height: 25px;
+  margin: 0;
 }
 
 .foot-butt {
-    font-family: Inter, sans-serif;
-    font-weight: bold; font-size: 16px; background-color: #000000;
-    line-height: 40px; color:#FFFFFF; border-radius: 5px; border: none;
-} 
+  flex: 0 0 auto;
+  white-space: nowrap;
+  padding: 12px 20px;
+  font-family: Inter, sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 20px;
+  background-color: #000;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
 
 .bottomfooter  ul {
     list-style: none; text-align: left;
@@ -1025,8 +1048,8 @@ margin-top: 40px;
 }
 
 .footer-content {
-    display: flex; flex-direction: row;
-     margin-left: -40px;
+    display: flex; flex-direction: column;
+     margin-left: -40px; padding: 0 20px;
 }
 
 .foot-txt {
